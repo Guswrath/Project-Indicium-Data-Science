@@ -16,8 +16,8 @@ Para instalar e executar o projeto, siga os passos abaixo:
 1. Instalação
 Clone este repositório para o seu ambiente local:
 
-git clone [URL_DO_SEU_REPOSITORIO]
-cd [NOME_DO_SEU_REPOSITORIO]
+git clone [https://github.com/Guswrath/Project-Indicium-Data-Science.git]
+cd [LH_CD_GUSTAVO-MARTINS]
 
 Crie um ambiente virtual (recomendado) e instale as dependências:
 
